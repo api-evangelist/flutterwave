@@ -135,7 +135,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Flutterwave Agentic Access](https://apis.io/agentic-access/flutterwave/flutterwave-agentic-access/)
 
-#### JSON Schema (8)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
@@ -143,8 +143,14 @@ The data models the API reads and writes.
 - [BranchList](https://apis.io/schemas/flutterwave/flutterwave-branch-list/)
 - [Flutterwave Charge](https://apis.io/schemas/flutterwave/flutterwave-charge/)
 - [Flutterwave Customer](https://apis.io/schemas/flutterwave/flutterwave-customer/)
+- [PaymentMethod](https://apis.io/schemas/flutterwave/flutterwave-payment-method/)
+- [PaymentMethodList](https://apis.io/schemas/flutterwave/flutterwave-payment-method-list/)
+- [PaymentMethodRequest](https://apis.io/schemas/flutterwave/flutterwave-payment-method-request/)
 - [Flutterwave Settlement](https://apis.io/schemas/flutterwave/flutterwave-settlement/)
 - [Flutterwave Transfer](https://apis.io/schemas/flutterwave/flutterwave-transfer/)
+- [VirtualAccount](https://apis.io/schemas/flutterwave/flutterwave-virtual-account/)
+- [VirtualAccountList](https://apis.io/schemas/flutterwave/flutterwave-virtual-account-list/)
+- [VirtualAccountRequest](https://apis.io/schemas/flutterwave/flutterwave-virtual-account-request/)
 - [Flutterwave Wallet Balance](https://apis.io/schemas/flutterwave/flutterwave-wallet/)
 - [WebhookEvent](https://apis.io/schemas/flutterwave/flutterwave-webhook-event/)
 
