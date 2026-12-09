@@ -135,15 +135,18 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Flutterwave Agentic Access](https://apis.io/agentic-access/flutterwave/flutterwave-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
+- [BankList](https://apis.io/schemas/flutterwave/flutterwave-bank-list/)
+- [BranchList](https://apis.io/schemas/flutterwave/flutterwave-branch-list/)
 - [Flutterwave Charge](https://apis.io/schemas/flutterwave/flutterwave-charge/)
 - [Flutterwave Customer](https://apis.io/schemas/flutterwave/flutterwave-customer/)
 - [Flutterwave Settlement](https://apis.io/schemas/flutterwave/flutterwave-settlement/)
 - [Flutterwave Transfer](https://apis.io/schemas/flutterwave/flutterwave-transfer/)
 - [Flutterwave Wallet Balance](https://apis.io/schemas/flutterwave/flutterwave-wallet/)
+- [WebhookEvent](https://apis.io/schemas/flutterwave/flutterwave-webhook-event/)
 
 #### JSON Structure (1)
 
@@ -204,6 +207,30 @@ Postman and Open Collection request collections.
 - [Flutterwave Wallets API](https://apis.io/collections/flutterwave/postman-flutterwave-wallets-api/)
 - …and 1 more published on APIs.io
 
+#### Overlays (19)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Flutterwave Account Resolution Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-account-resolution-api-phrasing-overlay/)
+- [Flutterwave Banks Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-banks-api-phrasing-overlay/)
+- [Flutterwave Chargebacks Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-chargebacks-api-phrasing-overlay/)
+- [Flutterwave Charges Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-charges-api-phrasing-overlay/)
+- [Flutterwave Customers Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-customers-api-phrasing-overlay/)
+- [Flutterwave Fees Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-fees-api-phrasing-overlay/)
+- [Flutterwave Mobilenetworks Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-mobilenetworks-api-phrasing-overlay/)
+- [Flutterwave Orchestration Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-orchestration-api-phrasing-overlay/)
+- [Flutterwave Orders Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-orders-api-phrasing-overlay/)
+- [Flutterwave Payment Methods Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-payment-methods-api-phrasing-overlay/)
+- [Flutterwave Rates Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-rates-api-phrasing-overlay/)
+- [Flutterwave Recipients Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-recipients-api-phrasing-overlay/)
+- [Flutterwave Refunds Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-refunds-api-phrasing-overlay/)
+- [Flutterwave Senders Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-senders-api-phrasing-overlay/)
+- [Flutterwave Settlements Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-settlements-api-phrasing-overlay/)
+- [Flutterwave Transfers Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-transfers-api-phrasing-overlay/)
+- [Flutterwave Virtual Accounts Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-virtual-accounts-api-phrasing-overlay/)
+- [Flutterwave Wallets Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-wallets-api-phrasing-overlay/)
+- [Flutterwave Webhooks Api Phrasing Overlay](https://apis.io/overlays/flutterwave/flutterwave-webhooks-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -249,8 +276,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.flutterwave.com/)
 - [Documentation](https://developer.flutterwave.com/docs)
 - [Getting started](https://developer.flutterwave.com/docs/getting-started.md)
+- [API reference](https://developer.flutterwave.com/api)
 - [Pricing](https://flutterwave.com/us/pricing)
+- [Sign up](https://app.flutterwave.com/register)
 - [Support](https://support.flutterwave.com)
+- [Changelog](https://developer.flutterwave.com/docs/changelog)
 - [Blog](https://flutterwave.com/us/blog)
 - [Terms of service](https://flutterwave.com/us/terms)
 - [Privacy policy](https://flutterwave.com/us/privacy-notice)
@@ -259,18 +289,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 55.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 58.9 |
+| Contract quality | 66.2 |
 | Contract governance | 27.3 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 67.9 |
-| Access clarity | 60.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 33.4** — agent-ready
+**Agent readiness 36.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -280,8 +310,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | verified |
-| Error Semantics | documented (partial credit) |
-| OpenAPI Examples | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -295,8 +325,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.3** — Payments
+**Regulatory alignment 25.9** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/flutterwave/](https://apis.io/providers/flutterwave/).
 
